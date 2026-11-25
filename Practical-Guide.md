@@ -11,3 +11,7 @@
 The [architecture puzzle](https://openontograph.org/architecture/) lets you change components and compare synthetic evidence at activation and withdrawal. Remove the PMS probe and compare detected divergence, coverage and unproven consumers. Switch to the incumbent scenario to inspect the equivalence assumptions. [简体中文](https://openontograph.org/architecture/?lang=zh-Hans) · [Independent review](https://github.com/sev7enITA/OntoGraph/tree/main/docs/architecture-review)
 
 [Example sources](https://github.com/sev7enITA/OntoGraph/tree/main/examples/adoption) · [Studio operations](https://github.com/sev7enITA/OntoGraph/wiki/Visual-Studio)
+
+## Weighted relationships
+
+Use the synthetic Finance model to assess how a field mapping affects month-end close and how the evidence changes the release decision. [Workflow and interactive example](https://github.com/sev7enITA/OntoGraph/wiki/Weighted-Relationships).

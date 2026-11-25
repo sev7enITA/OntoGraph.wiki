@@ -66,3 +66,7 @@ PolicyWatcher contributes change evidence and PALO Framework contributes the gov
 A skeptical buyer is right to keep Git/CI and the catalog if they already connect an approved release to observed decisions and verified withdrawal in each application. Introducing a second governance layer creates new ownership, adapter maintenance and evidence custody work. A paired test on real instances can change that decision when the evidence is auditable and OnToGraPh surfaces a material gap or reduces the cost of equivalent assurance.
 
 This counterargument is adapted from **Inkling 2 Mini Uncensored**, run locally in LM Studio after challenges from **Gemini 4 Neon High** and **GLM-5.4 Max**. [Market challenge and decisions](https://github.com/sev7enITA/OntoGraph/blob/main/docs/REVIEWS.md#market-challenge)
+
+## Weighted relationships
+
+Neo4j, Palantir, NVIDIA and OntoBricks already address parts of this problem. Compare their documented capabilities and practitioner reports against the same Finance decision. [Comparison and primary sources](https://github.com/sev7enITA/OntoGraph/blob/main/docs/WEIGHTED-RELATIONSHIPS-MARKET.md). [Workflow and interactive example](https://github.com/sev7enITA/OntoGraph/wiki/Weighted-Relationships).

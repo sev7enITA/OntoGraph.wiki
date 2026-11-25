@@ -4,6 +4,7 @@
 - [Home](https://github.com/sev7enITA/OntoGraph/wiki/Home)
 - [Why OnToGraPh exists](https://github.com/sev7enITA/OntoGraph/wiki/Why-OnToGraPh)
 - [Market position and standards](https://github.com/sev7enITA/OntoGraph/wiki/Market-and-Standards)
+- [Weighted relationships](https://github.com/sev7enITA/OntoGraph/wiki/Weighted-Relationships)
 - [Visual Studio](https://github.com/sev7enITA/OntoGraph/wiki/Visual-Studio)
 - [Governance Hub](https://github.com/sev7enITA/OntoGraph/wiki/Governance-Hub)
 - [Aurora 21](https://github.com/sev7enITA/OntoGraph/wiki/Aurora-21)

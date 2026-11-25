@@ -46,3 +46,7 @@ A live PolicyWatcher packet passed through a local OnToGraPh release into PALOâ€
 Version 0.1 is an offline reference implementation. Aurora 21 demonstrates release and verification with two simulated applications. Validation with real consumers and willingness to pay are goals for a customer pilot.
 
 [Public project site](https://openontograph.org/) Â· [Repository quick start](https://github.com/sev7enITA/OntoGraph/blob/main/README.md)
+
+## Weighted relationships
+
+Trace a change in a Finance WBS mapping to month-end close. See who assessed each dependency, inspect its evidence, and learn why an incomplete branch blocks release. [Workflow and interactive example](https://github.com/sev7enITA/OntoGraph/wiki/Weighted-Relationships).

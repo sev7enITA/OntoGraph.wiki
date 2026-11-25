@@ -78,3 +78,7 @@ Start the standalone Studio with `--registry` and open **Semantic Studio → Rel
 GitHub Actions and Azure Pipelines use the same verification command. An auditor can record the resulting evidence before activation. The release status then shows its commit, run and artifact alongside each application's separate observations.
 
 [DevOps quickstart and reproducible pilot](https://github.com/sev7enITA/OntoGraph/blob/main/examples/devops/README.md)
+
+## Weighted relationships
+
+In standalone Studio, select an edge to edit its consequence and confidence. In Weighted impact, select a changed object and choose whether complete assessments are required for its release. [Workflow and interactive example](https://github.com/sev7enITA/OntoGraph/wiki/Weighted-Relationships).
