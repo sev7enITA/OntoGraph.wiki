@@ -1,5 +1,7 @@
 [OnToGraPh Wiki](https://github.com/sev7enITA/OntoGraph/wiki/Home)
 
+[Practical guide, starter models and architecture puzzle](https://github.com/sev7enITA/OntoGraph/wiki/Practical-Guide)
+
 Run from the repository root:
 
 ```sh

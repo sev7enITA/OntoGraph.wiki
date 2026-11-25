@@ -1,4 +1,5 @@
 ### OnToGraPh
+- [Practical guide and examples](https://github.com/sev7enITA/OntoGraph/wiki/Practical-Guide)
 
 - [Home](https://github.com/sev7enITA/OntoGraph/wiki/Home)
 - [Why OnToGraPh exists](https://github.com/sev7enITA/OntoGraph/wiki/Why-OnToGraPh)

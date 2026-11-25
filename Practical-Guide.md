@@ -1,0 +1,13 @@
+# Practical guide and architecture puzzle
+
+[Open the practical guide](https://openontograph.org/guide/) · [简体中文](https://openontograph.org/guide/zh-Hans.html) · [Download both editions and the example files](https://openontograph.org/guide/OnToGraPh-practical-guide.zip)
+
+| Start here | What to try |
+| --- | --- |
+| Personal application | Import the [library model](https://openontograph.org/guide/personal-library.json) in Semantic Studio. Inspect the physical-copy concept and evaluate the lending rule for an available copy and one already on loan. |
+| Exchange between departments | Import the [WBS model](https://openontograph.org/guide/department-wbs.json). Follow the PMO, Finance and Warehouse columns to their distinct concepts. Preserve leading zeros and require an approved crosswalk before joining business records. |
+| Microsoft 365 Copilot | Use the [training glossary](https://openontograph.org/guide/wbs-glossary.csv) in a SharePoint test list, configure a named agent and test clarification, citations and access boundaries in your tenant. |
+
+The [architecture puzzle](https://openontograph.org/architecture/) lets you change components and compare synthetic evidence at activation and withdrawal. Remove the PMS probe and compare detected divergence, coverage and unproven consumers. Switch to the incumbent scenario to inspect the equivalence assumptions. [简体中文](https://openontograph.org/architecture/?lang=zh-Hans) · [Independent review](https://github.com/sev7enITA/OntoGraph/tree/main/docs/architecture-review)
+
+[Example sources](https://github.com/sev7enITA/OntoGraph/tree/main/examples/adoption) · [Studio operations](https://github.com/sev7enITA/OntoGraph/wiki/Visual-Studio)

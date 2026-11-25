@@ -1,5 +1,7 @@
 <img src="https://raw.githubusercontent.com/sev7enITA/OntoGraph/main/assets/brand/github-cover.png" alt="OnToGraPh and the Aurora 21 case: one rule change, two application decisions." width="900">
 
+[Practical guide, starter models and architecture puzzle](https://github.com/sev7enITA/OntoGraph/wiki/Practical-Guide)
+
 **When a shared rule changes, which applications are actually applying it?**
 
 OnToGraPh links the source excerpt, the affected control, the approval and the delivered version to the results observed in each application. It is designed for data governance, AI governance and operational risk owners who need to close a change across systems with different owners.
