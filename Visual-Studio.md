@@ -76,21 +76,3 @@ Start the standalone Studio with `--registry` and open **Semantic Studio → Rel
 GitHub Actions and Azure Pipelines use the same verification command. An auditor can record the resulting evidence before activation. The release status then shows its commit, run and artifact alongside each application's separate observations.
 
 [DevOps quickstart and reproducible pilot](https://github.com/sev7enITA/OntoGraph/blob/main/examples/devops/README.md)
-
-Keep the **Path**, **Type** and **Value** columns in the semantic workbook. Edit values in their declared type. Workbook import uses the same validator as JSON import.
-
-Start with your own semantic document:
-
-```sh
-python3 -m ontograph studio --model examples/aurora-21.json
-```
-
-Operate a release using an **existing local registry**:
-
-```sh
-python3 -m ontograph studio --registry path/to/registry.sqlite
-```
-
-The **Local registry** panel in **Evidence** uses a role token to prepare a candidate, record a vote, publish, withdraw and inspect the audit trail. The registry enforces identity, quorum and operation validity. Enter tokens in the panel at the time of use. The panel is available on the configured local server.
-
-[Release protocol](../PROTOCOL.md) · [Aurora 21](AURORA-21.md)
