@@ -50,3 +50,7 @@ Version 0.1 is an offline reference implementation. Aurora 21 demonstrates relea
 ## Weighted relationships
 
 Trace a change in a Finance WBS mapping to month-end close. See who assessed each dependency, inspect its evidence, and learn why an incomplete branch blocks release. [Workflow and interactive example](https://github.com/sev7enITA/OntoGraph/wiki/Weighted-Relationships).
+
+## Follow a disagreement through withdrawal
+
+Inspect Finance and PMO claims in the authenticated Studio, then follow the observed results in Beancount and LibreOffice Calc. [WBS pilot in English](https://github.com/sev7enITA/OntoGraph/wiki/WBS-Pilot) · [简体中文](https://github.com/sev7enITA/OntoGraph/wiki/WBS-Pilot-zh-Hans)

@@ -15,3 +15,7 @@ The [architecture puzzle](https://openontograph.org/architecture/) lets you chan
 ## Weighted relationships
 
 Use the synthetic Finance model to assess how a field mapping affects month-end close and how the evidence changes the release decision. [Workflow and interactive example](https://github.com/sev7enITA/OntoGraph/wiki/Weighted-Relationships).
+
+## Follow a disagreement through withdrawal
+
+Inspect Finance and PMO claims in the authenticated Studio, then follow the observed results in Beancount and LibreOffice Calc. [WBS pilot in English](https://github.com/sev7enITA/OntoGraph/wiki/WBS-Pilot) · [简体中文](https://github.com/sev7enITA/OntoGraph/wiki/WBS-Pilot-zh-Hans)

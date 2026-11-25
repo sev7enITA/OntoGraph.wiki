@@ -11,3 +11,5 @@
 - [Interactive pilot](https://openontograph.org/pilot/)
 - [Project website](https://openontograph.org/)
 - [Repository](https://github.com/sev7enITA/OntoGraph)
+
+- [WBS pilot in English](https://github.com/sev7enITA/OntoGraph/wiki/WBS-Pilot) · [简体中文](https://github.com/sev7enITA/OntoGraph/wiki/WBS-Pilot-zh-Hans)

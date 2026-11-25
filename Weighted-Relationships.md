@@ -50,3 +50,7 @@ The analyzer reports simple path prefixes. Overlapping paths can share steps; ad
 ## Reproduce the public cases
 
 Run `python3 -m examples.weighted.build_demo` from the checkout. The script derives the initial, corroborated, missing, disputed and fully assessed model/report pairs under `site/weights/`. Each report includes the canonical input model digest. Changing a selector on the public site reads the corresponding real engine output. Download the JSON to edit a custom input in Studio or run the CLI.
+
+## Follow a disagreement through withdrawal
+
+Inspect Finance and PMO claims in the authenticated Studio, then follow the observed results in Beancount and LibreOffice Calc. [WBS pilot in English](https://github.com/sev7enITA/OntoGraph/wiki/WBS-Pilot) · [简体中文](https://github.com/sev7enITA/OntoGraph/wiki/WBS-Pilot-zh-Hans)
