@@ -26,4 +26,4 @@ Open `out/aurora.html` to inspect results and digests. Choose fresh output paths
 
 The report identifies the simulated releases and packages, shows the cases observed and keeps uncertainty visible when a timeout occurs. An operational deployment requires qualified observers and adapters for the customer's applications.
 
-[Open the public report](https://www.fabriziodegni.com/OnToGraPh/demo/) · [Full protocol](https://github.com/sev7enITA/OntoGraph/blob/main/docs/PROTOCOL.md) · [Pilot criteria](https://github.com/sev7enITA/OntoGraph/wiki/Market-and-Standards#how-to-decide-whether-to-pay)
+[Open the public report](https://openontograph.org/demo/) · [Full protocol](https://github.com/sev7enITA/OntoGraph/blob/main/docs/PROTOCOL.md) · [Pilot criteria](https://github.com/sev7enITA/OntoGraph/wiki/Market-and-Standards#how-to-decide-whether-to-pay)
