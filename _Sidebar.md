@@ -1,4 +1,5 @@
 ### OnToGraPh
+- [Guided journey](https://github.com/sev7enITA/OntoGraph/wiki/Guided-Journey) · [简体中文](https://github.com/sev7enITA/OntoGraph/wiki/Guided-Journey-zh-Hans)
 - [Practical guide and examples](https://github.com/sev7enITA/OntoGraph/wiki/Practical-Guide)
 
 - [Home](https://github.com/sev7enITA/OntoGraph/wiki/Home)

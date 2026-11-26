@@ -1,5 +1,7 @@
 [OnToGraPh Wiki](https://github.com/sev7enITA/OntoGraph/wiki/Home)
 
+Choose a case and download a model before importing it in Studio. [Guided journey](https://github.com/sev7enITA/OntoGraph/wiki/Guided-Journey) · [简体中文](https://github.com/sev7enITA/OntoGraph/wiki/Guided-Journey-zh-Hans)
+
 [Practical guide, starter models and architecture puzzle](https://github.com/sev7enITA/OntoGraph/wiki/Practical-Guide)
 
 Run from the repository root:

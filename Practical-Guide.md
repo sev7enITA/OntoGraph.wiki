@@ -1,5 +1,7 @@
 # Practical guide and architecture puzzle
 
+Choose a case, try a tool and download the matching model. [English](https://openontograph.org/journey/) · [简体中文](https://openontograph.org/zh/journey/) · [Guided journey](https://github.com/sev7enITA/OntoGraph/wiki/Guided-Journey) · [简体中文](https://github.com/sev7enITA/OntoGraph/wiki/Guided-Journey-zh-Hans)
+
 [Open the practical guide](https://openontograph.org/guide/) · [简体中文](https://openontograph.org/guide/zh-Hans.html) · [Download both editions and the example files](https://openontograph.org/guide/OnToGraPh-practical-guide.zip)
 
 | Start here | What to try |
