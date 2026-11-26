@@ -14,3 +14,5 @@
 - [Repository](https://github.com/sev7enITA/OntoGraph)
 
 - [WBS pilot in English](https://github.com/sev7enITA/OntoGraph/wiki/WBS-Pilot) · [简体中文](https://github.com/sev7enITA/OntoGraph/wiki/WBS-Pilot-zh-Hans)
+
+- [Hidden risks of vibe coding](https://github.com/sev7enITA/OntoGraph/wiki/Hidden-Risks) · [简体中文](https://github.com/sev7enITA/OntoGraph/wiki/Hidden-Risks-zh-Hans)
