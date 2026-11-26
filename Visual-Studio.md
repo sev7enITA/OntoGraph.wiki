@@ -88,3 +88,5 @@ In standalone Studio, select an edge to edit its consequence and confidence. In 
 ## Follow a disagreement through withdrawal
 
 Inspect Finance and PMO claims in the authenticated Studio, then follow the observed results in Beancount and LibreOffice Calc. [WBS pilot in English](https://github.com/sev7enITA/OntoGraph/wiki/WBS-Pilot) · [简体中文](https://github.com/sev7enITA/OntoGraph/wiki/WBS-Pilot-zh-Hans)
+
+In a guided workspace, use the case checklist to run reference decisions and save your observations for the current draft revision. [Guided checklist](https://github.com/sev7enITA/OntoGraph/wiki/Guided-Journey#verify-the-saved-draft)
