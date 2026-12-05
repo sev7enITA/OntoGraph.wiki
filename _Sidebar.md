@@ -1,3 +1,5 @@
+- [Research changelog](https://github.com/sev7enITA/OntoGraph/blob/main/CHANGELOG.md) · [Benchmark methodology and model inventory](https://github.com/sev7enITA/OntoGraph/wiki/Benchmark-Methodology) · [评测方法](https://github.com/sev7enITA/OntoGraph/wiki/Benchmark-Methodology-zh-Hans)
+
 ### OnToGraPh
 - [Guided journey](https://github.com/sev7enITA/OntoGraph/wiki/Guided-Journey) · [简体中文](https://github.com/sev7enITA/OntoGraph/wiki/Guided-Journey-zh-Hans)
 - [Practical guide and examples](https://github.com/sev7enITA/OntoGraph/wiki/Practical-Guide)
