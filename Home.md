@@ -37,7 +37,7 @@ OnToGraPh 最初为 PALO Framework 和 PolicyWatcher 提供共享本体层，如
 | --- | --- |
 | [Why OnToGraPh exists](https://github.com/sev7enITA/OntoGraph/wiki/Why-OnToGraPh) | The problem, who faces it and the questions the project answers |
 | [Market position and standards](https://github.com/sev7enITA/OntoGraph/wiki/Market-and-Standards) | How the project can complement catalogs, knowledge graphs and Git/CI workflows |
-| [Visual Studio](https://github.com/sev7enITA/OntoGraph/wiki/Visual-Studio) | The native Process Modeler, semantic layers, field-level editing and paired pilot |
+| [Visual Studio](https://github.com/sev7enITA/OntoGraph/wiki/Visual-Studio) | [Five-screen product tour](https://openontograph.org/visual-studio/), local setup, scope-aware SQL glossary and draft mappings |
 | [Governance hub](https://github.com/sev7enITA/OntoGraph/wiki/Governance-Hub) | Top-down PALO authority, bottom-up PolicyWatcher evidence and the shared OnToGraPh engine |
 | [Aurora 21](https://github.com/sev7enITA/OntoGraph/wiki/Aurora-21) | A rule changes, the PMS declares the expected digest and produces a divergent result |
 | [Framework](https://github.com/sev7enITA/OntoGraph/blob/main/docs/FRAMEWORK.md) | Roles, accountability, the six PALO phases and the scope of evidence |
