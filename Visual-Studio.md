@@ -139,3 +139,6 @@ In **Graph**, select **Semantics → Entire model** to see fields and concepts t
 Open **Regression evidence** in Studio or [browse the same 24 records on the research site](https://openontograph.org/research/#regression-evidence). Select any of the earlier regressions. Each card links its question to the author's observation and classification, its revised Full Phase 1 outcome, any recorded passing isolated intervention, and the original CSV data row. A successful replay applies to the recorded proposal. A later Full result alone cannot establish its cause. Browsing these records leaves both benchmark outcomes and the ontology untouched.
 
 ![A paired observation, Full outcome and isolated replay](https://raw.githubusercontent.com/sev7enITA/OntoGraph/main/assets/studio/regression-evidence.png)
+
+
+Use **Source review** to compare an observed workbook with the active registry release, stage a proposal and inspect changed evidence. [Walkthrough and pilot captures](Source-Review).

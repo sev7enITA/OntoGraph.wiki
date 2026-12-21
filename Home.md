@@ -12,6 +12,8 @@ OnToGraPh 最初为 PALO Framework 和 PolicyWatcher 提供共享本体层，如
 
 **Version 0.3.0** adds comparison before approval, SHACL coverage, scoped MCP and rollback evidence. [Product changelog](Product-Changelog) · [Semantic release review](Semantic-Release-Review).
 
+**Studio 0.3.1** allows reviewers to compare observed sources, retain amendments and review changed evidence. [Source review](Source-Review) · [简体中文](Source-Review-zh-Hans).
+
 ## Start here
 
 [Research changelog](https://github.com/sev7enITA/OntoGraph/blob/main/CHANGELOG.md) · [Benchmark methodology and model inventory](https://github.com/sev7enITA/OntoGraph/wiki/Benchmark-Methodology) · [评测方法](https://github.com/sev7enITA/OntoGraph/wiki/Benchmark-Methodology-zh-Hans)

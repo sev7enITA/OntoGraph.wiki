@@ -42,3 +42,6 @@ python3 -m ontograph studio --model orders-studio-draft.json
 ## 查看回归记录
 
 在 **Regression evidence** 中选择问题，阅读观察记录、作者分类、后续完整测试结果和已记录的独立回放。原始 CSV 链接指向对应的数据行。[浏览 24 个公开案例](https://openontograph.org/zh/research/#regression-evidence)
+
+
+使用**来源审查**比较观测工作簿和当前发布版本，暂存提案并查看证据变更。[操作指南与案例截图](Source-Review-zh-Hans)。
