@@ -2,6 +2,8 @@
 
 [产品图解](https://openontograph.org/zh/visual-studio/) · [English guide](https://github.com/sev7enITA/OntoGraph/wiki/Visual-Studio)
 
+**0.3.0 新功能。** 在 **Semantic review** 中比较草稿、检查 SHACL 覆盖范围、查看迁移要求并暂存本地 RDF。[中文操作指南](Semantic-Release-Review) · [试用 Aurora 21](https://openontograph.org/zh/changelog/#aurora-21)。
+
 ## 启动截图所用版本
 
 从 [GitHub 下载源码 ZIP](https://github.com/sev7enITA/OntoGraph/archive/19d495cb0a06f791b39faf2030ff62e837a23083.zip)，解压后进入包含 README.md 的目录。安装 Python 3.10 或更高版本后，执行以下命令，并打开终端显示的本地地址。

@@ -10,6 +10,8 @@ OnToGraPh began as the shared ontology layer for PALO Framework and PolicyWatche
 
 OnToGraPh 最初为 PALO Framework 和 PolicyWatcher 提供共享本体层，如今已成为可独立运行的开源框架。你可以为自己的业务领域建模、审核规则，并在自己的应用中验证规则的实际效果。 [MIT 许可证](https://github.com/sev7enITA/OntoGraph/blob/main/LICENSE)。
 
+**Version 0.3.0** adds comparison before approval, SHACL coverage, scoped MCP and rollback evidence. [Product changelog](Product-Changelog) · [Semantic release review](Semantic-Release-Review).
+
 ## Start here
 
 [Research changelog](https://github.com/sev7enITA/OntoGraph/blob/main/CHANGELOG.md) · [Benchmark methodology and model inventory](https://github.com/sev7enITA/OntoGraph/wiki/Benchmark-Methodology) · [评测方法](https://github.com/sev7enITA/OntoGraph/wiki/Benchmark-Methodology-zh-Hans)

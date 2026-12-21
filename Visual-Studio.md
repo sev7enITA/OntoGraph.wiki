@@ -4,6 +4,8 @@ Choose a case and download a model before importing it in Studio. [Guided journe
 
 [Practical guide, starter models and architecture puzzle](https://github.com/sev7enITA/OntoGraph/wiki/Practical-Guide)
 
+**New in Studio 0.3.0.** Open **Semantic review** to compare a draft, check SHACL scope, inspect migration requirements or stage a local RDF vocabulary. [Semantic release review guide](Semantic-Release-Review) · [Run Aurora 21](https://openontograph.org/changelog/#aurora-21).
+
 ## Run the photographed version
 
 [Illustrated product tour](https://openontograph.org/visual-studio/) · [简体中文操作指南](https://github.com/sev7enITA/OntoGraph/wiki/Visual-Studio-zh-Hans)
