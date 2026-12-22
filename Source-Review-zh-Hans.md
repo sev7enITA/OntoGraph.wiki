@@ -1,5 +1,9 @@
 # 在工作室审查来源
 
+## 登录在线工作室
+
+使用已获试点权限的账户登录，在 [Aurora 21](https://openontograph.org/OntoGraph/decisions/?lang=zh-Hans&workspace=source-aurora-21#source-review) 或[私人图书馆](https://openontograph.org/OntoGraph/decisions/?lang=zh-Hans&workspace=journey-personal-library#source-review)中打开**来源审查**。查看者可以比较来源和阅读提案，编辑者可以暂存变更、修订提案和创建候选版本，指定审查员可以批准或提出异议。激活仍遵循现有的发布流程。
+
 将注册中心的当前发布版本与观测到的 OnToGraPh 工作簿或发布 JSON 比较。使用 `python3 -m ontograph studio --registry REGISTRY.sqlite` 启动工作室，打开 `/governance` 中的**来源审查**。输入角色令牌，选择观测文件或比较工作室草稿。结果会显示基准的激活编号和发布摘要。
 
 - **比较来源。** 按模型标识对齐定义、别名和关系，找出可能受影响的流程、控制项和应用。仅修改发布日期不会生成提案。

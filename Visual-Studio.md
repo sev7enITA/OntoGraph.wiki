@@ -141,4 +141,4 @@ Open **Regression evidence** in Studio or [browse the same 24 records on the res
 ![A paired observation, Full outcome and isolated replay](https://raw.githubusercontent.com/sev7enITA/OntoGraph/main/assets/studio/regression-evidence.png)
 
 
-Use **Source review** to compare an observed workbook with the active registry release, stage a proposal and inspect changed evidence. [Walkthrough and pilot captures](Source-Review).
+Use **Source review** to compare an observed workbook with the active registry release, stage a proposal and inspect changed evidence. [Authenticated pilots, walkthrough and captures](Source-Review#authenticated-studio).

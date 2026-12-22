@@ -1,5 +1,9 @@
 # Review an observed source in Studio
 
+## Authenticated Studio
+
+Sign in with an enrolled Studio account and open **Source review** in [Aurora 21](https://openontograph.org/OntoGraph/decisions/?lang=en&workspace=source-aurora-21#source-review) or [Personal Library](https://openontograph.org/OntoGraph/decisions/?lang=en&workspace=journey-personal-library#source-review). Viewers can compare sources and read proposals. Editors can stage changes, amend proposals and create candidates. Assigned reviewers can approve or object. Activation follows the existing publisher workflow.
+
 Use an active registry release as the baseline for an observed OnToGraPh workbook or release JSON. Open **Source review** in the semantic workspace at `/governance` after launching `python3 -m ontograph studio --registry REGISTRY.sqlite`. Enter a registry role token and choose the observed file, or compare the current Studio draft. Studio shows the activation and release digest used for the comparison.
 
 - **Compare a source.** Changes in definitions, aliases and graph relationships align with model identities. The result identifies potentially affected processes, controls and applications. A changed release effective time alone does not create a proposal.
