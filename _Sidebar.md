@@ -3,6 +3,7 @@
 ### OnToGraPh
 
 - [Product changelog](Product-Changelog)
+- [Verify an OnToGraPh release](Release-Verification) · [简体中文](Release-Verification-zh-Hans)
 - [Source review](Source-Review) · [简体中文](Source-Review-zh-Hans)
 - [Semantic release review](Semantic-Release-Review)
 - [Guided journey](https://github.com/sev7enITA/OntoGraph/wiki/Guided-Journey) · [简体中文](https://github.com/sev7enITA/OntoGraph/wiki/Guided-Journey-zh-Hans)

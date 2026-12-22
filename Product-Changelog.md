@@ -7,6 +7,10 @@
 | [0.2.0](https://github.com/sev7enITA/OntoGraph/releases/tag/v0.2.0) | Verification priority for a WBS application-check budget. | Decide which already-defined application checks to run first. |
 | [0.1.0](https://github.com/sev7enITA/OntoGraph/releases/tag/v0.1.0) | First signed offline Python engine, local Studio and pinned SQL glossary. | Model a rule, reproduce the Aurora 21 governance replay and test an approved glossary. |
 
+## Release signatures
+
+Version 0.3.1 uses a new OpenPGP signing key. Versions 0.2.0 and 0.1.0 keep their original keys and signatures. [Verify an OnToGraPh release](Release-Verification) · [简体中文](Release-Verification-zh-Hans)
+
 ## Authenticated Studio screenshots by pilot and role
 
 - [Aurora 21](https://openontograph.org/source-review/#aurora-online) · [Viewer](https://openontograph.org/source-review/images/online/aurora-viewer.webp) · [Editor](https://openontograph.org/source-review/images/online/aurora-editor.webp) · [Assigned reviewer](https://openontograph.org/source-review/images/online/aurora-reviewer.webp)
