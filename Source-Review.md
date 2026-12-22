@@ -18,13 +18,37 @@ Use an active registry release as the baseline for an observed OnToGraPh workboo
 
 [Examples with Studio screenshots](https://openontograph.org/source-review/) · [Semantic release review](Semantic-Release-Review)
 
-### Studio captures
+### Authenticated Studio screenshots
 
-![Aurora 21 compares before and after text for the Building definition.](https://openontograph.org/source-review/images/compare-aurora.webp)
+These screenshots were captured in authenticated online Studio using synthetic pilot accounts. Each case shows the controls available to its viewer, editor and assigned reviewer.
 
-![Aurora 21 links the amendment to its original and records the release candidate.](https://openontograph.org/source-review/images/drafts-aurora.webp)
+#### Aurora 21
 
-![Personal Library displays changed evidence and its lending rule.](https://openontograph.org/source-review/images/evidence-library.webp)
+**Viewer** · The workbook comparison highlights the added technical dossier requirement and the potentially affected process, control and applications.
+
+![Studio shows the approved and observed Building definitions side by side.](https://openontograph.org/source-review/images/online/aurora-viewer.webp)
+
+**Editor** · The revised draft links back to the original proposal. The editor names a reviewer, sets the quorum and can create a candidate.
+
+![The Aurora 21 amendment shows the reviewer, quorum and Create release candidate button.](https://openontograph.org/source-review/images/online/aurora-editor.webp)
+
+**Assigned reviewer** · Studio shows the candidate approval and the option to record an objection. The approved release remains active.
+
+![The Aurora 21 candidate shows an approval and the Approve candidate and Object to candidate buttons.](https://openontograph.org/source-review/images/online/aurora-reviewer.webp)
+
+#### Personal Library
+
+**Viewer** · The handover excerpt now records a staff check. Studio shows the previous and observed evidence and the linked lending rule. The definition stays the same.
+
+![Studio compares the two handover excerpts and lists the lend-copy rule.](https://openontograph.org/source-review/images/online/library-viewer.webp)
+
+**Editor** · The editor stages the evidence correction, retains its link to the original draft and can create a candidate for review.
+
+![The Personal Library amendment shows the evidence proposal link, reviewer and candidate controls.](https://openontograph.org/source-review/images/online/library-editor.webp)
+
+**Assigned reviewer** · The reviewer records approval of the evidence correction. The active baseline and lending definitions remain in place.
+
+![The Personal Library candidate shows a recorded approval and the two review actions.](https://openontograph.org/source-review/images/online/library-reviewer.webp)
 
 [简体中文](Source-Review-zh-Hans)
 

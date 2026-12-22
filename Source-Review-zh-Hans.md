@@ -14,8 +14,34 @@
 
 [带有工作室截图的示例](https://openontograph.org/zh/source-review/) · [角色与 API 参数](Source-Review)
 
-![Aurora 21 比较变更前后的建筑定义。](https://openontograph.org/source-review/images/compare-aurora.webp)
+## 在线工作室截图
 
-![Aurora 21 的修订提案和发布候选版本。](https://openontograph.org/source-review/images/drafts-aurora.webp)
+截图直接取自登录后的在线工作室，使用合成试点账户，展示两个案例中查看者、编辑者和指定审查员能使用的操作。截图界面为英语。
 
-![私人图书馆案例中的证据变更及关联借阅规则。](https://openontograph.org/source-review/images/evidence-library.webp)
+### Aurora 21
+
+**查看者** · 对比工作簿后，可以看到新增的技术档案要求，以及可能受影响的流程、控制项和应用。
+
+![工作室并排显示获批的建筑定义和新来源中的定义。](https://openontograph.org/source-review/images/online/aurora-viewer.webp)
+
+**编辑者** · 修订草稿保留原提案的链接。编辑者指定审查员、设置所需批准数，并可创建候选版本。
+
+![Aurora 21 修订提案显示审查员、所需批准数和创建候选版本按钮。](https://openontograph.org/source-review/images/online/aurora-editor.webp)
+
+**指定审查员** · 工作室显示候选版本已获批准，也提供提出异议的操作。获批发布版本继续生效。
+
+![Aurora 21 候选版本显示批准记录以及批准和提出异议按钮。](https://openontograph.org/source-review/images/online/aurora-reviewer.webp)
+
+### 私人图书馆
+
+**查看者** · 交接记录增加了工作人员的核对信息。工作室显示变更前后的证据和关联借阅规则，定义保持一致。
+
+![工作室并排比较两份交接证据，并列出 lend-copy 借阅规则。](https://openontograph.org/source-review/images/online/library-viewer.webp)
+
+**编辑者** · 编辑者暂存证据修订，保留原草稿链接，并可创建候选版本供审查。
+
+![私人图书馆修订提案显示原提案链接、审查员和候选版本操作。](https://openontograph.org/source-review/images/online/library-editor.webp)
+
+**指定审查员** · 审查员批准证据修订。当前基准继续生效，借阅定义保持一致。
+
+![私人图书馆候选版本显示批准记录以及两项审查操作。](https://openontograph.org/source-review/images/online/library-reviewer.webp)
